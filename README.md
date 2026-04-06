@@ -2,7 +2,7 @@
 
 ![Made with ❤️](https://img.shields.io/badge/made%20by-Mortis-blueviolet)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Userscripts](https://img.shields.io/badge/scripts-2-blue)
+![Userscripts](https://img.shields.io/badge/scripts-1-blue)
 
 This repository contains a collection of userscripts designed to introduce features that are not officially added.
 
@@ -27,7 +27,7 @@ To use these userscripts, install a userscript manager browser extension:
 
 
 
-### 🤖 AI-powered CRON Schedule Helper
+### 🤖 AI-powered CRON Schedule Helper (Deprecated)
 
 Helps you create CRON schedules easily with AI, including automatic timezone adjustments so you don’t have to calculate offsets manually.
 
